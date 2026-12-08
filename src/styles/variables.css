@@ -1,0 +1,70 @@
+:root {
+  /* Color System */
+  --color-background: #FAF9F6;
+  --color-surface: #FFFFFF;
+  --color-text-primary: #20242B;
+  --color-text-secondary: #667085;
+  --color-primary: #142B49;
+  --color-accent: #315D8A;
+  --color-accent-light: #E9F0F7;
+  --color-border: #E8E5DF;
+  --color-surface-muted: #F3F1EC;
+  --color-success: #47845B;
+
+  /* Derived Interactive & Surface Tokens */
+  --color-primary-hover: #0F2138;
+  --color-nav-backdrop: rgba(250, 249, 246, 0.92);
+  --shadow-card: 0 1px 3px rgba(20, 43, 73, 0.04), 0 4px 14px rgba(20, 43, 73, 0.03);
+  --shadow-card-hover: 0 4px 12px rgba(20, 43, 73, 0.07), 0 12px 28px rgba(20, 43, 73, 0.05);
+  --shadow-modal: 0 20px 50px rgba(20, 43, 73, 0.14);
+
+  /* Typography */
+  --font-heading: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --text-hero: clamp(2.5rem, 4.5vw, 3.5rem);
+  --text-section: 2rem;
+  --text-project: clamp(1.25rem, 1.4vw, 1.35rem);
+  --text-subheading: 1.0625rem;
+  --text-body: 1rem;
+  --text-nav: 0.875rem;
+  --text-label: 0.75rem;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  --lh-heading: 1.2;
+  --lh-hero: 1.15;
+  --lh-body: 1.6;
+  --lh-label: 1.4;
+
+  /* 8px Spacing System */
+  --space-1: 0.5rem;   /* 8px */
+  --space-2: 1rem;     /* 16px */
+  --space-3: 1.5rem;   /* 24px */
+  --space-4: 2rem;     /* 32px */
+  --space-6: 3rem;     /* 48px */
+  --space-8: 4rem;     /* 64px */
+  --space-10: 5rem;    /* 80px */
+  --space-12: 6rem;    /* 96px */
+
+  /* Layout */
+  --container-max: 1200px;
+  --container-pad: var(--space-6); /* 48px desktop */
+  --section-pad: var(--space-10);  /* 80px desktop */
+  --nav-height: 72px;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 9999px;
+
+  /* Transitions */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 200ms;
+  --duration-normal: 280ms;
+  --duration-reveal: 450ms;
+}
